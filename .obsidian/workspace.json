@@ -29,16 +29,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b4a84d3e2281ce17",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
             "id": "ea5a899d4dd3c175",
             "type": "leaf",
             "state": {
@@ -53,8 +43,7 @@
             },
             "group": "d0640d38baf7e327"
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -219,10 +208,11 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "github-sync:Sync with Remote": false
     }
   },
-  "active": "188143cd0092edb0",
+  "active": "ea5a899d4dd3c175",
   "lastOpenFiles": [
     "Untitled.canvas",
     "Smart Vehicular Systems/Vehicular Networking.md",
