@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "cdbdbf6c516841ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "0d52e92fc66a0057",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "188143cd0092edb0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Smart Vehicular Systems/Vehicular Networking.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Vehicular Networking"
+            },
+            "group": "d0640d38baf7e327"
+          }
+        ]
+      },
+      {
+        "id": "4be11b56282a631b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4a84d3e2281ce17",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "ea5a899d4dd3c175",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Smart Vehicular Systems/Vehicular Networking.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Vehicular Networking"
+            },
+            "group": "d0640d38baf7e327"
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4ad115fd540683a9",
+    "type": "split",
+    "children": [
+      {
+        "id": "8fddcd7679e91f94",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "639addbedfdfb6e3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a732f76073964f82",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f2c530b332d0a391",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "63690e44c8f73799",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a93fc0af0c5e26c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9e61ebf94c0b77dc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Smart Vehicular Systems/Vehicular Networking.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "cf87174ef8063862",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Continous Batching.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b5b3855df160aca7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e941a850255f1916",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c2de01f5f8fc77fe",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Continous Batching.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "omnisearch:Omnisearch": false
+    }
+  },
+  "active": "188143cd0092edb0",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Smart Vehicular Systems/Vehicular Networking.md",
+    "Smart Vehicular Systems/Pasted image 20261024231641.png",
+    "Smart Vehicular Systems",
+    "Data Intensive Application",
+    "Software Architecture & Platform",
+    "Advanced Software Modelling & Design",
+    "Intelligent System Engineering",
+    "Distributed Systems",
+    "Concurrent Programming",
+    "Continous Batching.md",
+    "Welcome.md",
+    "Batching"
+  ]
+}
