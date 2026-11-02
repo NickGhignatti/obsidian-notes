@@ -11,14 +11,12 @@
             "id": "188143cd0092edb0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Smart Vehicular Systems/Vehicular Networking.md",
-                "mode": "source",
-                "source": false
+                "file": "Smart Vehicular Systems/Pasted image 20261102113858.png"
               },
-              "icon": "lucide-file",
-              "title": "Vehicular Networking"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261102113858"
             },
             "group": "d0640d38baf7e327"
           }
@@ -32,14 +30,12 @@
             "id": "ea5a899d4dd3c175",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Smart Vehicular Systems/Vehicular Networking.md",
-                "mode": "preview",
-                "source": false
+                "file": "Smart Vehicular Systems/Pasted image 20261102113858.png"
               },
-              "icon": "lucide-file",
-              "title": "Vehicular Networking"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261102113858"
             },
             "group": "d0640d38baf7e327"
           }
@@ -212,12 +208,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "188143cd0092edb0",
+  "active": "639addbedfdfb6e3",
   "lastOpenFiles": [
-    "Pasted image 20261102113858.png",
     "Pasted image 20261102113842.png",
-    "Untitled.canvas",
+    "Smart Vehicular Systems/Pasted image 20261102113858.png",
     "Smart Vehicular Systems/Vehicular Networking.md",
+    "Untitled.canvas",
     "Smart Vehicular Systems/Pasted image 20261024231641.png",
     "Smart Vehicular Systems",
     "Data Intensive Application",
