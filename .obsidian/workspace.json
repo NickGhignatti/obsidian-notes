@@ -35,7 +35,7 @@
               "type": "markdown",
               "state": {
                 "file": "Smart Vehicular Systems/Vehicular Networking.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -105,7 +105,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "63690e44c8f73799",
@@ -214,6 +215,8 @@
   },
   "active": "188143cd0092edb0",
   "lastOpenFiles": [
+    "Pasted image 20261102113858.png",
+    "Pasted image 20261102113842.png",
     "Untitled.canvas",
     "Smart Vehicular Systems/Vehicular Networking.md",
     "Smart Vehicular Systems/Pasted image 20261024231641.png",
