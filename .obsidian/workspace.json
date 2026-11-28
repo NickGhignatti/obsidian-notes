@@ -4,40 +4,44 @@
     "type": "split",
     "children": [
       {
-        "id": "0d52e92fc66a0057",
+        "id": "c164de2e6e5cb608",
         "type": "tabs",
         "children": [
           {
-            "id": "188143cd0092edb0",
+            "id": "8e558005ea79e907",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Smart Vehicular Systems/Pasted image 20261102113858.png"
+                "file": "Smart Vehicular Systems/02 In-Car Networking.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261102113858"
+              "icon": "lucide-file",
+              "title": "02 In-Car Networking"
             },
-            "group": "d0640d38baf7e327"
+            "group": "3545d43e75dd45ce"
           }
         ]
       },
       {
-        "id": "4be11b56282a631b",
+        "id": "420fea04adb50d0c",
         "type": "tabs",
         "children": [
           {
-            "id": "ea5a899d4dd3c175",
+            "id": "06907bd5145ccde4",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Smart Vehicular Systems/Pasted image 20261102113858.png"
+                "file": "Smart Vehicular Systems/02 In-Car Networking.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261102113858"
+              "icon": "lucide-file",
+              "title": "02 In-Car Networking"
             },
-            "group": "d0640d38baf7e327"
+            "group": "3545d43e75dd45ce"
           }
         ]
       }
@@ -101,7 +105,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 261.1796875
   },
   "right": {
     "id": "63690e44c8f73799",
@@ -210,11 +214,24 @@
   },
   "active": "639addbedfdfb6e3",
   "lastOpenFiles": [
-    "Pasted image 20261102113842.png",
-    "Smart Vehicular Systems/Pasted image 20261102113858.png",
-    "Smart Vehicular Systems/Vehicular Networking.md",
+    "Smart Vehicular Systems/images/Pasted image 20261127153723.png",
+    "Smart Vehicular Systems/images/Pasted image 20261127151805.png",
+    "Smart Vehicular Systems/01 Vehicular Networking.md",
+    "Smart Vehicular Systems/02 In-Car Networking.md",
+    "Smart Vehicular Systems/images/Pasted image 20261125164032.png",
+    "Smart Vehicular Systems/images/Pasted image 20261123145637.png",
+    "**zonal architecture**.md",
+    "Smart Vehicular Systems/images/Pasted image 20261123145100.png",
+    "Smart Vehicular Systems/images/Pasted image 20261123140534.png",
+    "Smart Vehicular Systems/images/Pasted image 20261123121341.png",
+    "Smart Vehicular Systems/images/Pasted image 20261116140840.png",
+    "Pasted image 20261116113531.png",
+    "Smart Vehicular Systems/images/Pasted image 20261116113538.png",
+    "Smart Vehicular Systems/images/Pasted image 20261024231641.png",
+    "Smart Vehicular Systems/images",
+    "Programming/Arrays.md",
+    "Programming",
     "Untitled.canvas",
-    "Smart Vehicular Systems/Pasted image 20261024231641.png",
     "Smart Vehicular Systems",
     "Data Intensive Application",
     "Software Architecture & Platform",
